@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 1000px;
+  max-width: 1080px;
+  margin: auto;
+  justify-content: spacebetween;
+}
+
+.mein {
+  display: flex;
+  justify-content: en;
+  font-size: 19px;
+  margin-top: 100px;
+}
+
+.header {
+  display: flex;
+  gap: 50px;
+  margin-top: 30px;
+  margin-left: 580px;
+}
+
+.mein-text h3 {
+  font-size: 25px;
+  color: black;
+  font-weight: 500;
+}
+
+.mein-text p {
+  color: rgba(0, 0, 0, 0.384);
+  font-size: 15px;
+  margin-top: 30px;
+}
+
+.mein button {
+  padding: 10px;
+  margin: 2px;
+  margin-top: 20px;
+  color: white;
+  background-color: brown;
+  border: none;
+}
+
+.mein-img {
+  margin-left: 700px;
+  margin: 0 auto;
+}
+
+/* ! button */
+
+#button {
+  background-color: rgba(0, 255, 255, 0.183);
+  height: 500px;
+}
+
+section .button-1 {
+  display: flex;
+}
+
+.button-1 .o-1 {
+  width: 100%;
+  max-width: 1280px;
+  gap: 580px;
+  margin: 0 auto;
+  margin-top: 40px;
+  margin-left: 140px;
+}
+
+/*! .o-1 */
+
+.mie {
+  display: flex;
+  gap: 250px;
+  object-fit: contain;
+}
+
+.mie .velit {
+  display: flex;
+  gap: 30px;
+  font-size: 16px;
+}
+
+.mie a {
+  margin-left: 270px;
+  margin-bottom: 90px;
+  border: none;
+  justify-content: space-between;
+}
+
+.mie-0 {
+  width: 430px;
+  height: 280px;
+  justify-content: space-between;
+  background-color: azure;
+  padding-left: 30px;
+  padding-top: 27px;
+  margin: 0 auto;
+  font-size: 20px;
+}
+
+.mie-2 {
+  display: flex;
+  gap: 30px;
+}
+
+.con a {
+  justify-content: space-between;
+}
+
+/* !world */
